@@ -127,7 +127,7 @@ export default function Contact() {
 
                 <p style={styles.paragraph}>
                     Whether you want to discuss a project, collaborate, or just say hi, feel free to reach out.
-                    you can reach me at aidan.repchik@gmail.com
+                    aidan.repchik@gmail.com
                 </p>
 
                 <div style={styles.buttonGroup}>
